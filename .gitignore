@@ -40,3 +40,7 @@ Thumbs.db
 # Machine-specific OpenCode configuration
 /opencode.json
 retest-results/
+backend/data/
+*.db
+frontend/src/data/mockData.ts
+frontend/src/data/mockScreenshots.ts
